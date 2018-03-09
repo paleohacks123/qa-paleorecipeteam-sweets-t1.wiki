@@ -4,7 +4,7 @@ Please use all major browser sets. (https://www.w3counter.com/globalstats.php)
 No need to make a spreadsheet, please include all reporting within Repository. Include Steps to Reproduce, Expected Result, Severity, & Environment.
 
 
-URL(s) to test: (Only test these urls not whole funnel)
+URL(s) to test: (Only test these url(s) not whole funnel)
 https://www.paleorecipeteam.com/sweets-stage/ 
 
 Highlights:
